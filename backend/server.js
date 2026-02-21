@@ -1,6 +1,9 @@
+require('dotenv').config();
 const mongoose = require('mongoose');
 const app = require('./app');
 const connectDB = require('./config/db');
+
+const PORT = process.env.PORT || 3000;
 
 connectDB().then(() => {    
 
@@ -13,5 +16,5 @@ require('./cron/gameSessionCleanup');
 require('./cron/yearReview');
 
 
-    app.listen(3000, () => console.log('Server running'));
+    app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
   });

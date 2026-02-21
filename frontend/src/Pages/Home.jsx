@@ -3,19 +3,19 @@ import { motion } from 'framer-motion';
 import { base44 } from '@/api/base44Client';
 import { useQuery } from '@tanstack/react-query';
 import { Gamepad2, Lock, Plus, Camera, Compass, Play, Music } from 'lucide-react';
-import { BackendAPI } from '../Components/BackendConnector';
+import { BackendAPI } from '@/components/BackendConnector';
 
-import TimeGreeting from '../ui/TimeGreeting';
-import DayCounter from '../ui/DayCounter';
-import ConnectionMeter from '../ui/ConnectionMeter';
-import QuickActionTile from '../ui/QuickActionTile';
-import MemoryPreviewCard from '../ui/MemoryPreviewCard';
-import DailySurpriseCard from '../ui/DailySurpriseCard';
-import MoodSelector from '../ui/MoodSelector';
-import LiveActivityFeed from '../ui/LiveActivityFeed';
-import QuickGameLauncher from '../ui/QuickGameLauncher';
-import InteractiveStats from '../ui/InteractiveStats';
-import FloatingParticles from '../ui/FloatingParticles';
+import TimeGreeting from '@/components/ui/TimeGreeting';
+import DayCounter from '@/components/ui/DayCounter';
+import ConnectionMeter from '@/components/ui/ConnectionMeter';
+import QuickActionTile from '@/components/ui/QuickActionTile';
+import MemoryPreviewCard from '@/components/ui/MemoryPreviewCard';
+import DailySurpriseCard from '@/components/ui/DailySurpriseCard';
+import MoodSelector from '@/components/ui/MoodSelector';
+import LiveActivityFeed from '@/components/ui/LiveActivityFeed';
+import QuickGameLauncher from '@/components/ui/QuickGameLauncher';
+import InteractiveStats from '@/components/ui/InteractiveStats';
+import FloatingParticles from '@/components/ui/FloatingParticles';
 
 export default function Home() {
   const [profile, setProfile] = useState(null);

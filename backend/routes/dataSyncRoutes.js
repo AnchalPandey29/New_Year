@@ -1,5 +1,5 @@
 const router = require('express').Router();
-const controller = require('../controllers/dataSync.controller');
+const controller = require('../controllers/dataSyncController');
 
 router.post('/run', controller.run);
 
